@@ -5,7 +5,7 @@
 # linux/amd64 only (also when built on an arm64 machine): Chrome for Testing has no
 # Linux arm64 build.
 
-FROM --platform=linux/amd64 node:26-slim@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc AS node
+FROM --platform=linux/amd64 node:26-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818 AS node
 
 FROM node AS base
 WORKDIR /app
